@@ -17,7 +17,7 @@ Before using the aem-boilerplate, we recommend you to go through the documentati
 
 ```sh
 npm i
-```
+```  
 
 ## Linting
 
